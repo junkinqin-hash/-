@@ -53,7 +53,7 @@
 | --- | --- | --- | --- |
 | Apple Inc.（StoreKit / App Store） | 提供商品价格、购买、订阅管理和恢复购买 | 商品与交易状态、权益有效期等。付款由 Apple 处理。 | [Apple《App Store 与隐私》](https://www.apple.com.cn/legal/privacy/data/zh-cn/app-store/) |
 | DCloud（uni-app iOS 运行引擎 / DCUniBase） | 运行支持、兼容性及性能和故障诊断 | 引擎隐私清单声明收集用于分析的崩溃数据，未关联用户身份、未用于跟踪。依引擎公开政策，诊断可能涉及设备与系统参数、网络与 IP、匿名设备标识、应用版本、资源使用情况及异常堆栈。 | [DCloud App 引擎隐私政策](https://dcloud.io/license/appprivacy.html) |
-| GitHub（在线协议托管） | 在浏览器显示在线协议 | 点击“在 GitHub 查看”时，应用会查询协议文件是否可用。GitHub 在处理在线访问请求时可接收 IP 地址等网络请求信息。 | [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
+| GitHub（在线协议托管） | 在浏览器显示在线协议 | 打开在线协议时，应用会查询协议文件是否可用。GitHub 在处理在线访问请求时可接收 IP 地址等网络请求信息。 | [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
 
 （三）除下列情形外，我们不会对外提供你的个人信息：取得你的单独同意；法律法规规定或司法、行政机关依法提出要求；为维护你或他人的生命、财产安全所必需；因合并、分立、收购导致主体变更，且要求承接方继续受本政策约束。
 
