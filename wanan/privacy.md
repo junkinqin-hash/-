@@ -1,8 +1,8 @@
-# 晚安小屋隐私政策 · Wanan Privacy Policy
+# 晚安困困隐私政策 · Goodnight Kunkun Privacy Policy
 
 更新日期 / Last updated: 2026-12-15
 
-晚安小屋（以下简称“本应用”）由杭州市钱塘区泰恩特专业设计工作室（个体工商户）运营。本政策说明本应用在你的设备上处理哪些信息、为什么处理，以及你可以如何删除或撤回。
+晚安困困（以下简称“本应用”）由杭州市钱塘区泰恩特专业设计工作室（个体工商户）运营。本政策说明本应用在你的设备上处理哪些信息、为什么处理，以及你可以如何删除或撤回。
 
 ## 简体中文
 
@@ -17,7 +17,7 @@
 - 睡眠记录：上床时间、睡着时间、起床时间、夜里醒来的情况，以及记录后的统计与报告；
 - 作息计划：8 周计划所处的阶段、每天要做的事的完成情况；
 - 偏好设置：房间场景、音量、背景音与播放组合、收藏的音频、提醒时间、睡眠设置；
-- 伙伴相关的本地数据：伙伴名字、金币、背包里的道具与使用状态。
+- 伙伴相关的本地数据：伙伴状态、金币、背包里的道具与使用状态。
 
 这些数据不经过网络传输，也不提供跨设备同步。换机、重装或清除应用数据后无法恢复。
 
@@ -66,11 +66,11 @@
 
 ### No account, no server
 
-Wanan works without sign-up, login, phone number or email. We do not run a backend for this app. Your sleep logs are never uploaded to us, and we cannot read or retrieve them.
+Goodnight Kunkun works without sign-up, login, phone number or email. We do not run a backend for this app. Your sleep logs are never uploaded to us, and we cannot read or retrieve them.
 
 ### What stays on your device
 
-Sleep times (to bed, fell asleep, woke up), night wakings and the statistics built from them; your 8-week schedule progress; preferences such as room scene, volume, background sounds, saved mixes, favourites, reminders and sleep settings; and local companion data (name, coins, backpack items). These stay in the app's data on this device, are not transmitted, and are not synced across devices. Reinstalling or clearing app data removes them.
+Sleep times (to bed, fell asleep, woke up), night wakings and the statistics built from them; your 8-week schedule progress; preferences such as room scene, volume, background sounds, saved mixes, favourites, reminders and sleep settings; and local companion data (coins, backpack items). These stay in the app's data on this device, are not transmitted, and are not synced across devices. Reinstalling or clearing app data removes them.
 
 ### Microphone and night clips
 
